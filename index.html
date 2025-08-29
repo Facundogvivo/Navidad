@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viejito Pascuero</title>
+    <link rel="Shortcut Icon" type="image/x-icon" href="Imagenes/logo.ico" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Cuadro con el formulario y botón de play -->
+    <div id="formContainer" class="formContainer">
+        <form id="playForm">
+            <h1>Escribamos la carta al viejito pascuero<br>&#9731;&#65039; &nbsp;&nbsp; &#127877;</h1>
+            <h3>¿Cuál es el correo de un adulto?</h3>
+            <input type="text" id="txt_correo" name="txt_correo" placeholder="Escribe tu correo" required><br>
+            <button type="submit" id="playButton">EMPECEMOS</button>
+        </form>
+    </div>
+
+    <!-- Segundo formulario oculto -->
+    <div id="secondFormContainer" class="formContainer">
+        <form id="secondForm">
+            <h1>¿Cuál es tu nombre?</h1>
+            <input type="text" id="txt_nombre" name="txt_nombre" placeholder="Escribe tu nombre" required><br>
+            <button type="submit" id="nombre">Siguiente</button>
+        </form>
+    </div>
+
+    <!-- Tercer formulario oculto -->
+    <div id="thirdFormContainer">
+        <form id="thirdForm">
+            <h1>¿Eres niña o niño?</h1>
+            <div class="button-container">
+                <button type="button" id="niña" onclick="genero('niña');">
+                    &#128072;&nbsp;NIÑA&nbsp;&#9792;&#65039;
+                </button>
+                <button type="button" id="niño" onclick="genero('niño');">
+                    &#9794;&#65039;&nbsp;NIÑO&nbsp;&#128073;
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Cuarto formulario oculto -->
+    <div id="fourthFormContainer" class="formContainer">
+        <form id="fourthForm">
+            <h1 id="txt_titulo">¿Qué le quieres pedir al viejito pascuero?</h1>
+            <input type="text" id="txt_regalo" name="txt_regalo" placeholder="Escribe tu regalo" required><br>
+            <button type="submit" id="regalo">&#127873;&nbsp;Siguiente&nbsp;&#127873;</button>
+        </form>
+    </div>
+
+    <!-- Quinto formulario oculto -->
+    <div id="fifthFormContainer" class="formContainer">
+        <form id="fifthForm">
+            <div class="carta">
+                <h1>Carta a Viejito Pascuero</h1>
+                <p id="txt_carta_1"></p>
+                <p id="txt_carta_2"></p>
+                <p id="txt_carta_3"></p>
+                <p class="firma" id="txt_carta_4"></p>
+            </div>
+            <br>
+            <button type="submit" id="enviar">Enviar</button>
+        </form>
+    </div>
+
+    <!-- Sexto formulario oculto -->
+    <div id="sixthFormContainer" class="formContainer">
+        <form id="sixthForm">
+            <h1>!!! FELICIDADES !!!</h1>
+            <p id="txt_envio" style="text-align: justify"></p>
+
+            <br>
+            <button type="button" id="aceptar" onclick="inicio()">Aceptar</button>
+        </form>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script> <!-- JS externo -->
+</body>
+
+</html>
